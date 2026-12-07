@@ -1,1 +1,1 @@
-{"team": "", "engine": "", "opt": "", "set": ""}
+{"team": "2A202603932", "engine": "qd-int8", "opt": "m=24,ef_construct=128", "set": "ef=28,rescore=1,oversampling=1.5"}
